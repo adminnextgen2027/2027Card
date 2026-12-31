@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #35104e, #10051e 70%);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      radial-gradient(2px 2px at 20px 30px, white, transparent),
+      radial-gradient(2px 2px at 80px 100px, #ffb6d5, transparent),
+      radial-gradient(2px 2px at 150px 170px, white, transparent);
+    background-size: 200px 200px;
+    animation: twinkle 4s linear infinite;
+}
+
+@keyframes twinkle {
+    50% { opacity: .3; }
+}
+
+.container {
+    width: 92%;
+    max-width: 650px;
+    padding: 35px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.top {
+    color: #ffb5d0;
+    letter-spacing: 5px;
+    font-size: 12px;
+    animation: fadeIn 2s ease;
+}
+
+h1 {
+    font-size: clamp(45px, 10vw, 75px);
+    font-family: 'Great Vibes', cursive;
+    color: #ffb3d1;
+    text-shadow: 0 0 15px #ff268b, 0 0 40px #ff268b;
+    margin: 20px 0;
+    animation: glow 2s infinite alternate;
+}
+
+.year {
+    font-size: clamp(65px, 15vw, 100px);
+    font-weight: 700;
+    letter-spacing: 8px;
+    background: linear-gradient(90deg, #fff, #ff91c5, #ffe7a4);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 20px #ff70b5);
+    animation: zoom 2s ease;
+}
+
+.subtitle {
+    color: #ffd6e6;
+    font-size: 15px;
+    margin: 20px 0;
+    line-height: 2;
+}
+
+.card {
+    margin-top: 30px;
+    padding: 30px 23px;
+    border: 1px solid #ff8cba;
+    border-radius: 25px;
+    background: rgba(255,255,255,.07);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 35px rgba(255,70,150,.2);
+    animation: rise 2s ease;
+}
+
+.card p {
+    line-height: 2;
+    font-size: 14px;
+    color: #ffe5f0;
+}
+
+.romantic {
+    font-family: 'Great Vibes', cursive;
+    color: #ff9bc6;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+button {
+    margin-top: 25px;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ff398a, #ff8aaf);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff398a;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 35px #ff398a;
+}
+
+#secret {
+    display: none;
+    margin-top: 25px;
+    animation: fadeIn 2s ease;
+}
+
+
+.candle-scene {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 35px;
+    height: 140px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.candle {
+    position: relative;
+    width: 35px;
+    height: 85px;
+    background: linear-gradient(
+        90deg, #a65c80, #ffe0c5, #c27b9d
+    );
+    border-radius: 7px 7px 4px 4px;
+    box-shadow: 0 0 25px #ff9d9d55;
+}
+
+.candle-small {
+    height: 60px;
+}
+
+.flame {
+    position: absolute;
+    width: 17px;
+    height: 29px;
+    background: radial-gradient(
+        ellipse at bottom, #fff9a5, #ff9d28, #ff4d00
+    );
+    border-radius: 50% 50% 45% 45%;
+    top: -34px;
+    left: 9px;
+    transform-origin: bottom center;
+    animation: flicker .6s infinite alternate;
+    box-shadow: 0 0 20px #ffb347, 0 0 40px #ff8c42;
+}
+
+.wick {
+    position: absolute;
+    width: 3px;
+    height: 9px;
+    background: #292020;
+    top: -9px;
+    left: 16px;
+}
+
+.candle-glow {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: #ffb34722;
+    border-radius: 50%;
+    top: -50px;
+    left: -32px;
+    filter: blur(20px);
+    animation: glow-candle 2s infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes flicker {
+    0% { transform: rotate(-5deg) scale(.9); }
+    50% { transform: rotate(4deg) scale(1.1); }
+    100% { transform: rotate(-3deg) scale(.95); }
+}
+
+@keyframes glow-candle {
+    from { opacity: .4; transform: scale(.8); }
+    to { opacity: 1; transform: scale(1.2); }
+}
+
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff76ae;
+    animation: floatUp 8s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes glow {
+    to { text-shadow: 0 0 30px #ff168b, 0 0 65px #ff168b; }
+}
+
+@keyframes zoom {
+    from { transform: scale(.4); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes rise {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+canvas {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #dca6bf;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+<canvas id="fireworks"></canvas>
+
+<div class="container">
+
+<div class="candle-scene">
+    <div class="candle">
+        <div class="flame"></div>
+        <div class="wick"></div>
+        <div class="wax"></div>
+        <div class="candle-glow"></div>
+    </div>
+
+    <div class="candle candle-small">
+        <div class="flame"></div>
+        <div class="wick"></div>
+        <div class="wax"></div>
+        <div class="candle-glow"></div>
+    </div>
+
+    <div class="candle">
+        <div class="flame"></div>
+        <div class="wick"></div>
+        <div class="wax"></div>
+        <div class="candle-glow"></div>
+    </div>
+</div>
+
+
+    <div class="top">A LITTLE WISH FROM MY HEART ❤️</div>
+
+    <h1>Happy New Year</h1>
+
+    <div class="year">2027</div>
+
+    <div class="subtitle">
+        A new year, a new beginning...<br>
+        But some feelings remain forever. ❤️
+    </div>
+
+    <div class="card">
+
+        <div class="romantic">Dear      ❤️</div>
+
+        <p>
+        As this beautiful year begins, I just want to wish you
+        endless happiness, peaceful days and countless reasons
+        to smile.
+        <br><br>
+
+        I don't know what this new year has planned for us,
+        but I genuinely hope life gives you everything
+        your heart wishes for.
+        <br><br>
+
+        May every dream you have come true, may every tear
+        turn into a smile, and may you always be surrounded
+        by people who make you feel special.
+        </p>
+
+        <div class="romantic">
+            You deserve all the happiness in the world. 🌹
+        </div>
+
+        <button onclick="showMessage()">
+            Open One Special Message 💌
+        </button>
+
+        <div id="secret">
+           
+<p>
+    Maybe I was never a part of your story the way
+    I wished to be, but you will always be a beautiful
+    part of mine.
+    <br><br>
+
+    I loved you silently, expected nothing in return,
+    and kept wishing for your happiness, even when
+    I wasn't the reason behind your smile.
+    <br><br>
+
+    Perhaps we were never meant to be together,
+    but my feelings were real, and the memories
+    will always be precious to me.
+    <br><br>
+
+    As this new year begins, I don't ask life to bring
+    you back to me. I just ask it to keep you happy,
+    protect your smile, and give you everything
+    your heart deserves.
+    <br><br>
+
+    Even if I remain just a memory in your life,
+    you will always be a beautiful chapter in mine.
+</p>
+
+
+            <div class="romantic">
+                Always wishing you the best... ❤️
+            </div>
+
+            <div style="font-size:30px">🌹 💖 🌹</div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with love, just for you ❤️
+        <br><br>
+        Goodbye 2026 · Welcome 2027 ✨
+    </div>
+
+</div>
+
+<script>
+function showMessage() {
+    const msg = document.getElementById("secret");
+    msg.style.display = "block";
+    createBurst();
+    document.querySelector("button").innerText =
+        "A Wish From My Heart ❤️";
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["❤️","💖","💕","✨","🌹"][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 450);
+
+// Fireworks
+const canvas = document.getElementById("fireworks");
+const ctx = canvas.getContext("2d");
+
+function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener("resize", resize);
+
+let particles = [];
+
+function burst(x, y) {
+    for(let i = 0; i < 65; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = Math.random() * 5 + 2;
+
+        particles.push({
+            x, y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            life: 90,
+            color: `hsl(${Math.random()*360},100%,70%)`
+        });
+    }
+}
+
+function createBurst() {
+    burst(
+        Math.random() * canvas.width,
+        Math.random() * canvas.height * .6
+    );
+}
+
+setInterval(createBurst, 1100);
+
+function animate() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    particles.forEach((p, i) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += .025;
+        p.life--;
+
+        ctx.globalAlpha = Math.max(0, p.life / 90);
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 2.5, 0, Math.PI * 2);
+        ctx.fill();
+
+        if(p.life <= 0) particles.splice(i, 1);
+    });
+
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(animate);
+}
+
+animate();
+</script>
+
+</body>
+</html>
